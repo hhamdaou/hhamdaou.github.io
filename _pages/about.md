@@ -12,8 +12,11 @@ profile:
     <p>Ångströmlaboratoriet, Lägerhyddsvägen 1 Box 516, 751 20 </p>
     <p>Uppsala, Sweden</p>
 
-news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
+announcements:
+  enabled: false
+latest_posts:
+  enabled: false
+selected_papers: false
 social: true # includes social icons at the bottom of the page
 ---
 

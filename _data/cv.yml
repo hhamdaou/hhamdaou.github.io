@@ -1,0 +1,150 @@
+---
+cv:
+  name: Hassane Hamdaoui
+  label: Physicist, Data Scientist
+  email: hamdaouihassane@gmail.com
+  phone: "(+46) 734796613"
+  website: https://hhamdaou.github.io
+  location: Uppsala, Sweden
+  address:
+    city: Uppsala
+    countryCode: SE
+  image: assets/img/prof_pic.jpg
+  summary: PhD in Physics with expertise in advanced data analysis, statistical modeling, and machine learning. Experienced in handling large datasets and optimizing web applications.
+  social_networks:
+  - network: GitHub
+    username: hhamdaou
+  - network: LinkedIn
+    username: hassanehamdaoui
+  sections:
+    Experience:
+    - company: Uppsala University
+      position: Researcher
+      location: Uppsala, Sweden
+      start_date: '2024-02-01'
+      end_date: present
+      summary: Leading efforts in data analysis and software development for research projects.
+      highlights:
+      - Using LHC data collected by ATLAS experiment for search for exotic particles using data driven background estimation.
+      - Developing and optimizing a web application to query run data from multiple databases, process relevant information, and store it in a dedicated PostgreSQL database on the back end, with ReactJS powering the front-end operations.
+      - Collaborating with cross-functional teams in the field of data-driven analysis, physics and software.
+    - company: Stony Brook University
+      position: Postdoctoral Associate
+      location: Stony Brook, NY, US
+      start_date: '2021-11-01'
+      end_date: '2023-11-01'
+      summary: Conducted data analysis using IceCube Neutrino Observatory data.
+      highlights:
+      - Neutrino-nucleon cross section measurement with IceCube Cascades data.
+      - Search for nuclearites.
+    - company: Mohammed V University
+      position: Doctorate in High Energy Physics
+      location: Rabat, Morocco
+      start_date: '2016-11-01'
+      end_date: '2021-06-01'
+      summary: Observation of light-by-light scattering in heavy-ion collisions with the ATLAS detector at the LHC
+      highlights:
+      - Measurement of light-by-light scattering
+      - 'Argon emulation in the ATLAS TRT '
+      - " TRT PID studies"
+      - DOM integration for KM3NET
+    Education:
+    - institution: Mohammed V University
+      location: Rabat, Morocco
+      area: High Energy Physics
+      studyType: PhD
+      start_date: '2016-11-01'
+      end_date: '2021-06-01'
+      courses:
+      - Observation of light-by-light scattering in heavy-ion collisions with the ATLAS detector at the LHC
+    - institution: Mohammed I University
+      location: Oujda, Morocco
+      area: Physics of Matter and Radiation
+      studyType: Master of Science
+      start_date: '2014-11-01'
+      end_date: '2016-06-01'
+      courses:
+      - Python programming
+      - Data analysis
+    - institution: Mohammed I University
+      location: Oujda, Morocco
+      area: Physics
+      studyType: Bachelor of Science
+      start_date: '2011-11-01'
+      end_date: '2014-06-01'
+    Skills:
+    - name: Programming
+      icon: fas fa-code
+      keywords:
+      - Python
+      - C/C++
+      - SQL
+      - JavaScript
+      - MATLAB
+      - Shell Scripting
+    - name: Tools & Frameworks
+      icon: fas fa-tools
+      keywords:
+      - Git
+      - Docker
+      - ReactJS
+      - Flask
+      - pandas
+      - scikit-learn
+      - Django
+    - name: Data Science
+      icon: fas fa-database
+      keywords:
+      - Machine Learning
+      - Statistical Modeling
+      - High-Performance Computing
+    Research and Teaching Activities:
+    - bullet: "**Presenter**: [Blois2026 37th Rencontres de Blois](https://blois.in2p3.fr/2026/): Searches for vector-like fermions and leptoquarks with the ATLAS detector — 10-15 May 2026, Blois, France"
+    - bullet: "**Presenter**: [WIN2025 Weak Interacions and Neutrinos 2025](https://iop.eventsair.com/win-2025/): Searches for Dark Matter with the ATLAS and CMS Experiments at the LHC — 9-13 June 2025, Sussex, UK"
+    - bullet: "**Participant**: [PyHEP 2022 (virtual) workshop](https://indico.cern.ch/event/1150631/): 12-16 Sep 2022, Online"
+    - bullet: "**Participant**: [The fourth school on tools, techniques and methods for Computational and Data Science for High Energy Physics](http://codas-hep.org/): 11-15 Oct 2021, Princeton, NJ, US, Princeton Univercity"
+    - bullet: "**Presenter**: [12th International workshop on Multiple Partonic Interactions at the LHC](https://indico.lip.pt/event/688/contributions/3777/): Jets and UPC physics in heavy-ion collisions at the LHC — 11-15 Oct 2021, Lisbon, Portugal, LIP"
+    - bullet: "**Presenter**: [The LXXI International conference, Nuclear physics and elementary particle physics. Nuclear physics technologies](https://indico.cern.ch/event/1012633/): Ultra-peripheral physics with ATLAS — 20-25 Sep 2021, Online / St. Petersburg, St. Petersburg University"
+    - bullet: "**Participant**: [PyHEP 2021 (virtual) Workshop](https://indico.cern.ch/event/1019958/): 5-9 July 2021, Online"
+    - bullet: "**Teaching**: Practical Work: Monte Carlo Simulation with GEANT4 for master students: Nov 2019 – Mar 2020, Rabat, Morocco, Faculty of Sciences"
+    - bullet: "**Teaching**: Nuclear Physics Practical Work for bachelor students: Sep 2019 – Jan 2020, Rabat, Morocco, Faculty of Sciences"
+    - bullet: "**Participant**: [CERN-Fermilab Hadron Collider Physics Summer Schools](https://indico.cern.ch/event/795313/): 28 Aug - 6 Sep 2019, Geneva, Switzerland, CERN"
+    - bullet: "**Participant**: [Workshop on interpreting the LHC Run 2 data and beyond](http://indico.ictp.it/event/8679/overview): 27-31 May 2019, Trieste, Italy, ICTP"
+    - bullet: "**Training**: University pedagogy: May 24 – July 19, 2019, Rabat, Morocco, Faculty of Sciences"
+    - bullet: "**Participant**: [La Thuile 2019 - Les Rencontres de Physique de la Vallée d'Aoste](https://agenda.infn.it/event/17057/): March 2019, La Thuile, Italy, INFN"
+    - bullet: "**Training**: Scientific Publishing: Feb 22 – Mar 9, 2019, Rabat, Morocco, Faculty of Sciences"
+    - bullet: "**Presenter**: The 9th edition of the National Meeting for Youth Researchers in Physics: December 2018, Casablanca, Morocco, Faculty of Sciences Ben M'Sik"
+    - bullet: "**Qualification**: ATLAS Qualification Task: Sep 2018, Geneva, Switzerland, ATLAS experiment, CERN"
+    - bullet: "**Participant & Organizer**: [5th Edition of the Franco-Moroccan School of Nuclear Measurement and Instrumentation](http://fsr.um5.ac.ma/EFMMIN5/): October 2018, Rabat, Morocco, Faculty of Sciences"
+    - bullet: "**Awarded 1st Prize in presentation Competitions**: National Center for Physics: 6-17 August 2018, Islamabad, Pakistan, National Center for Physics (NCP)"
+    - bullet: "**Participant**: [7th School on LHC Physics](http://indico.ncp.edu.pk/indico/conferenceDisplay.py?confId=127): 6-17 August 2018, Islamabad, Pakistan, National Center for Physics (NCP)"
+    - bullet: "**Presenter**: [First Biennial African Conference on Fundamental Physics and Applications](https://indico.cern.ch/event/667667/contributions/2951740/): July 2018, Windhoek, Namibia, Namibia University of Sciences and Technology"
+    - bullet: "**Participant**: [Fifth African School of Fundamental Physics and its Applications](https://indico.cern.ch/event/656460/): June – July 2018, Windhoek, Namibia, University of Namibia"
+    - bullet: "**Participant**: [The first spring school for electroweak symmetry breaking](https://indico.cern.ch/event/673580/): April 2018, Maratea, Italy, VBSCan COST Network"
+    - bullet: "**Traineeship**: Transition Radiation Tracker Group: April – May 2018, Geneva, Switzerland, European Center for Nuclear Research (CERN)"
+    - bullet: "**Organizer**: [ATLAS Master Classes (Hands-on particle physics)](https://physicsmasterclasses.org/index.php?cat=archive&page=schedule_2018): February 2018, Marrakesh, Morocco, Victor Hugo High School"
+    Languages:
+    - name: English
+      summary: Fluent
+    - name: French
+      summary: Fluent
+    - name: Arabic
+      summary: Native Speaker
+    Interests:
+    - name: Sports
+      icon: fas fa-futbol
+      keywords:
+      - Football
+      - Hiking
+      - Camping
+      - Skiing
+    - name: Arts
+      icon: fas fa-palette
+      keywords:
+      - Photography
+      - Cinema
+    - name: Miscellaneous
+      icon: fas fa-compass
+      keywords:
+      - Traveling
+      - Reading

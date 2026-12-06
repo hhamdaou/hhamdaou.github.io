@@ -4,7 +4,8 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 5
-cv_pdf: Resume_Hamdaoui.pdf # you can also use external links here
+cv_pdf: /assets/pdf/Resume_Hamdaoui.pdf
+cv_format: rendercv
 description: .
 toc:
   sidebar: left
