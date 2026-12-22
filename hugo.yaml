@@ -13,9 +13,10 @@ defaultContentLanguageInSubdir: false
 
 languages:
   en:
-    label: "English"
     weight: 1
     contentDir: "content"
+    params:
+      label: "English"
     menu:
       main:
         - identifier: cv
@@ -29,7 +30,6 @@ languages:
           url: /gallery
           weight: 2
   es:
-    label: "Español"
     weight: 2
     contentDir: "content/es"
     menu:
@@ -45,6 +45,7 @@ languages:
           url: /es/gallery
           weight: 2
     params:
+      label: "Español"
       hero:
         intro: "Hola, mi nombre es"
         title: "Hassane Hamdaoui"
@@ -256,7 +257,6 @@ languages:
         title: "Publicaciones"
   fr:
     contentDir: "content/fr"
-    label: "Français"
     weight: 3
     menu:
       main:
@@ -271,6 +271,7 @@ languages:
           url: /fr/gallery
           weight: 2
     params:
+      label: "Français"
       hero:
         intro: "Bonjour, je m'appelle"
         title: "Hassane Hamdaoui"
