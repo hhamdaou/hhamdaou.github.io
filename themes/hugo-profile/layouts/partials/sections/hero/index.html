@@ -1,9 +1,10 @@
 {{ if .Site.Params.hero.enable | default false }}
 {{- $hero := .Site.Language.Params.hero | default .Site.Params.hero -}}
+{{- $about := .Site.Language.Params.about | default .Site.Params.about -}}
 <section id="hero" class="py-5 align-middle">
     <div class="container px-3 px-sm-5 px-md-5 px-lg-5 pt-lg-3">
         <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-8 content {{ if .Site.Params.animate }}animate{{ end }}" id="primary-font">
+            <div class="col-sm-12 col-md-12 col-lg-8 content hero-text-column {{ if .Site.Params.animate }}animate{{ end }}" id="primary-font">
                 <span class="subtitle">
                     {{ $hero.intro }}
                 </span>
@@ -16,6 +17,19 @@
                 <p class="hero-content">
                     {{ $hero.content | markdownify }}
                 </p>
+                {{ if .Site.Params.about.enable | default false }}
+                <div class="hero-about-content">
+                    {{ $about.content | markdownify }}
+                    {{ if .Site.Params.about.skills.enable }}
+                    <p>{{ $about.skills.title | default .Site.Params.about.skills.title }}</p>
+                    <ul>
+                        {{ range .Site.Params.about.skills.items }}
+                        <li>{{ . | markdownify }}</li>
+                        {{ end }}
+                    </ul>
+                    {{ end }}
+                </div>
+                {{ end }}
                 <div class="row">
                     <div class="col-auto h-100">
                         {{ if .Site.Params.hero.button.enable }}
@@ -32,7 +46,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-sm-12 col-md-12 col-lg-4">
+            <div class="col-sm-12 col-md-12 col-lg-4 hero-image-column">
                 <div class="row justify-content-center">
                     <div class="col-sm-12 col-md-9 pt-5 image {{ if .Site.Params.animate }}animate{{ end }} px-5 px-md-5 px-lg-0 text-center">
                         <img src="{{ .Site.Params.hero.image }}"

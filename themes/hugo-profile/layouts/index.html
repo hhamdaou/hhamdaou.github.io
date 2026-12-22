@@ -1,7 +1,14 @@
 {{ define "head" }}
 <meta name="description" content={{ .Site.Params.description }}>
-<link rel="stylesheet" href="{{ (printf "%scss/index.css" (.Site.Params.staticPath | default "")) | relURL }}" media="all">
+<link rel="stylesheet" href="{{ (printf "%scss/index.css?v=20261221-2" (.Site.Params.staticPath | default "")) | relURL }}" media="all">
 <link rel="stylesheet" href="{{ (printf "%scss/projects.css" (.Site.Params.staticPath | default "")) | relURL }}" media="all">
+{{ with .Site.GetPage "/gallery" }}
+<link rel="stylesheet" href="{{ (printf "%scss/gallery.css" ($.Site.Params.staticPath | default "")) | relURL }}">
+{{ if .Params.viewer | default true }}
+<link rel="stylesheet" href="{{ (printf "%sviewer/viewer.min.css" ($.Site.Params.staticPath | default "")) | relURL }}">
+<script src="{{ (printf "%sviewer/viewer.min.js" ($.Site.Params.staticPath | default "")) | relURL }}"></script>
+{{ end }}
+{{ end }}
 
 <!-- fontawesome -->
 <script defer src="{{ (printf "%sfontawesome-6/all-6.4.2.js" (.Site.Params.staticPath | default "")) | relURL }}"></script>
@@ -12,11 +19,107 @@
 {{ end }}
 
 {{ define "main" }}
-{{- partial "sections/hero/index.html" . -}}
-{{- partial "sections/about.html" . -}}
-{{- partial "sections/experience.html" . -}}
-{{- partial "sections/education.html" . -}}
-{{- partial "sections/projects.html" . -}}
-{{- partial "sections/achievements.html" . -}}
-{{- partial "sections/contact.html" . -}}
+{{- $about := .Site.Language.Params.about | default .Site.Params.about -}}
+{{- $experience := .Site.Language.Params.experience | default .Site.Params.experience -}}
+{{- $education := .Site.Language.Params.education | default .Site.Params.education -}}
+{{- $projects := .Site.Language.Params.projects | default .Site.Params.projects -}}
+{{- $publications := .Site.Language.Params.publications | default .Site.Params.publications -}}
+{{- $contact := .Site.Language.Params.contact | default .Site.Params.contact -}}
+<nav id="profile-mobile-tabs" aria-label="Profile sections">
+	{{ if and (.Site.Params.about.enable | default false) (not (.Site.Params.navbar.menus.disableAbout | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#about">{{ $about.title | default (i18n "nav_about") }}</a>
+	{{ end }}
+	{{ if and (.Site.Params.experience.enable | default false) (not (.Site.Params.navbar.menus.disableExperience | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#experience">{{ $experience.title | default (i18n "nav_experience") }}</a>
+	{{ end }}
+	{{ if and (.Site.Params.education.enable | default false) (not (.Site.Params.navbar.menus.disableEducation | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#education">{{ $education.title | default (i18n "nav_education") }}</a>
+	{{ end }}
+	{{ if and (.Site.Params.projects.enable | default false) (not (.Site.Params.navbar.menus.disableProjects | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#projects">{{ $projects.title | default (i18n "nav_projects") }}</a>
+	{{ end }}
+	{{ if and (.Site.Params.publications.enable | default false) (not (.Site.Params.navbar.menus.disablePublications | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#publications">{{ $publications.title | default (i18n "nav_publications") }}</a>
+	{{ end }}
+	{{ if and (.Site.Params.contact.enable | default false) (not (.Site.Params.navbar.menus.disableContact | default false)) }}
+	<a href="{{ .Site.Home.RelPermalink }}#contact">{{ $contact.title | default (i18n "nav_contact") }}</a>
+	{{ end }}
+	{{ with .Site.GetPage "/gallery" }}<a href="{{ $.Site.Home.RelPermalink }}#gallery">{{ .Title }}</a>{{ end }}
+</nav>
+<div id="profile-tab-panels">
+	<div class="profile-tab-panel" data-profile-panel="about">
+		{{- partial "sections/hero/index.html" . -}}
+	</div>
+	<div class="profile-tab-panel" data-profile-panel="experience">
+		{{- partial "sections/experience.html" . -}}
+	</div>
+	<div class="profile-tab-panel" data-profile-panel="education">
+		{{- partial "sections/education.html" . -}}
+	</div>
+	<div class="profile-tab-panel" data-profile-panel="projects">
+		{{- partial "sections/projects.html" . -}}
+	</div>
+	{{ with .Site.GetPage "/gallery" }}
+	<div class="profile-tab-panel" data-profile-panel="gallery">{{ partial "sections/gallery.html" . }}</div>
+	{{ end }}
+	<div class="profile-tab-panel" data-profile-panel="publications">
+		{{- partial "sections/publications.html" . -}}
+	</div>
+	<div class="profile-tab-panel" data-profile-panel="contact">
+		{{- partial "sections/contact.html" . -}}
+	</div>
+</div>
+<script>
+	(() => {
+		const panels = Array.from(document.querySelectorAll('#profile-tab-panels > [data-profile-panel]'));
+		const panelIds = new Set(panels.map((panel) => panel.dataset.profilePanel));
+		const tabs = Array.from(document.querySelectorAll('header .navbar-nav a[href], #profile-mobile-tabs a[href]')).filter((link) => {
+			const url = new URL(link.href, window.location.href);
+			return url.pathname === window.location.pathname && panelIds.has(url.hash.slice(1));
+		});
+		if (!panels.length || !tabs.length) return;
+
+		const activate = (panelId) => {
+			panels.forEach((panel) => {
+				panel.hidden = panel.dataset.profilePanel !== panelId;
+			});
+			tabs.forEach((tab) => {
+				const selected = new URL(tab.href, window.location.href).hash.slice(1) === panelId;
+				tab.classList.toggle('profile-tab-active', selected);
+				if (selected) tab.setAttribute('aria-current', 'page');
+				else tab.removeAttribute('aria-current');
+			});
+			if (panelId === 'gallery') initializeGalleryViewer();
+		};
+
+		const initializeGalleryViewer = () => {
+			const gallery = document.getElementById('gallery');
+			if (!gallery || gallery.dataset.viewerInitialized || typeof Viewer === 'undefined') return;
+			gallery.dataset.viewerInitialized = 'true';
+			new Viewer(gallery, {{ with .Site.GetPage "/gallery" }}{{ .Params.viewerOptions | jsonify | safeJS }}{{ else }}{}{{ end }});
+		};
+
+		const activateFromLocation = () => {
+			const panelId = window.location.hash.slice(1);
+			activate(panelIds.has(panelId) ? panelId : panels[0].dataset.profilePanel);
+		};
+
+		tabs.forEach((tab) => {
+			tab.addEventListener('click', (event) => {
+				event.preventDefault();
+				const panelId = new URL(tab.href, window.location.href).hash.slice(1);
+				if (window.location.hash !== `#${panelId}`) window.history.pushState(null, '', `#${panelId}`);
+				activate(panelId, true);
+				const navbar = document.getElementById('navbarContent');
+				if (navbar && navbar.classList.contains('show') && window.bootstrap?.Collapse) {
+					window.bootstrap.Collapse.getOrCreateInstance(navbar).hide();
+				}
+			});
+		});
+
+		window.addEventListener('popstate', activateFromLocation);
+		window.addEventListener('hashchange', activateFromLocation);
+		activateFromLocation();
+	})();
+</script>
 {{ end }}

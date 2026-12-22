@@ -57,7 +57,7 @@ params:
     textAlign: left
 ```
 
-Fonts (Alata, Lora, Roboto) are loaded from Google Fonts in `head.html`; edit `static/css/font.css` or add [custom CSS](Advanced-Customization#custom-css) to change families.
+Fonts (DM Sans and Space Grotesk) are loaded from Google Fonts in `head.html`; edit `static/css/font.css` or add [custom CSS](Advanced-Customization#custom-css) to change families.
 
 ## Animations
 

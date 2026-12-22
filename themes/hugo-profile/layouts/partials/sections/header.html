@@ -124,11 +124,11 @@
                     </li>
                     {{ end }}
 
-                    {{ if and (.Site.Params.achievements.enable | default false) (not (.Site.Params.navbar.menus.disableAchievements | default false)) }}
+                    {{ if and (.Site.Params.publications.enable | default false) (not (.Site.Params.navbar.menus.disablePublications | default false)) }}
                     <li class="nav-item navbar-text">
-                        <a class="nav-link" href="{{ .Site.Home.RelPermalink }}#achievements"
-                            aria-label="achievements">
-                            {{ .Site.Params.achievements.title | default (i18n "nav_achievements") }}
+                        <a class="nav-link" href="{{ .Site.Home.RelPermalink }}#publications"
+                            aria-label="publications">
+                            {{ .Site.Params.publications.title | default (i18n "nav_publications") }}
                         </a>
                     </li>
                     {{ end }}
@@ -168,7 +168,7 @@
                     {{else}}
                     <!-- Single menu item -->
                     <li class="nav-item navbar-text">
-                        <a class="nav-link" href="{{.URL}}" title="{{ .Title }}">
+                        <a class="nav-link{{ if and (eq .Identifier "cv") (eq $.Type "cv") }} profile-tab-active{{ end }}" href="{{ if eq .Identifier "gallery" }}{{ $.Site.Home.RelPermalink }}#gallery{{ else }}{{ .URL }}{{ end }}" title="{{ .Title }}" {{ if and (eq .Identifier "cv") (eq $.Type "cv") }}aria-current="page"{{ end }}>
                             {{ .Pre }}
                             {{ .Name }}
                         </a>

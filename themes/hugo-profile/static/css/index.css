@@ -261,125 +261,61 @@ header .navbar.animate {
     color: var(--text-secondary-color) !important;
 }
 
-#experience * {
-    background-color: transparent !important;
-}
-
-#experience .tab-pane > * {
-    opacity: 0.9;
-}
-
-#experience .tab-pane small {
-    opacity: 0.8;
-}
-
-#experience .tab-pane ul {
-    padding-top: 1%;
-    padding-bottom: 1%;
-}
-
-#experience .experience-container .tab-content > .tab-pane p {
-    padding: 1% 0;
-    margin: 0;
-}
-
-#experience .experience-container {
+#experience .card *,
+#education .card * {
     background-color: var(--secondary-color) !important;
-    border-radius: .75rem;
+}
+
+#experience .card {
+    border-radius: 1.5rem;
     box-shadow: 0px 8px 56px rgb(15 80 100 / 16%);
+    border: 2px solid var(--text-secondary-color) !important;
+    transition: box-shadow .2s linear, opacity .2s linear;
+    transition: transform 0.2s;
 }
 
-#experience .nav-item .nav-link {
-    color: var(--text-color) !important;
-    border-bottom: 2px solid transparent; 
-    border-radius: 0%;
-    transition: none;
-    cursor: pointer;
+#experience .card .card-body {
+    border-radius: 1.5rem;
+    padding: 2rem;
 }
 
-#experience .nav-item .nav-link.active {
-    color: var(--text-color) !important;
-    border-bottom: 2px solid var(--primary-color); 
-    opacity: 0.8;
+#experience .card:hover {
+    transition: 0.3s;
+    box-shadow: 0 4px 11px rgb(15 80 100 / 16%);
+    border: 2px solid var(--primary-color) !important;
 }
 
-#experience .nav-item .nav-link.active:hover { 
-    transition: none !important;
-}
-
-#experience .nav-item .nav-link:hover {
-    border-bottom: 2px solid var(--primary-color);
-    opacity: 0.8;
-}
-
-#experience a {
-    opacity: 0.9;
+#experience .card .card-body > a h6 {
     display: inline-block;
-    text-decoration: none;
     color: var(--text-link-color) !important;
 }
 
-#experience a::after {
+#experience .card .card-body > a h6::after {
     content: "";
     display: block;
-    width: 0px;
+    width: 0;
     height: 2px;
-    bottom: 0.37em;
     background-color: var(--primary-color);
     transition: all 0.25s cubic-bezier(0.645,0.045,0.355,1);
-    opacity: 0.5;
 }
 
-#experience a:hover::after, #experience a:focus::after, #experience a:active::after {
+#experience .card .card-body > a h6:hover::after,
+#experience .card .card-body > a h6:focus::after {
     width: 100%;
 }
 
-#experience .experience-container .tab-content .tab-pane ul {
-    overflow: hidden;
-    list-style: none;
-    margin-bottom: 0;
+#experience .card .experience-content a {
+    color: var(--text-link-color) !important;
 }
 
-#experience .experience-container .tab-content .tab-pane ul li {
-    position: relative;
-    margin-bottom: 10px;
-    padding-left: 20px;
-}
-
-#experience .experience-container .tab-content .tab-pane ul li::before {
-    content: "▹";
-    color: var(--primary-color);
-    position: absolute;
-    left: 0px;
-}
-
-#experience .experience-container .tab-content .tab-pane .featuredLink img {
+#experience .card .featuredLink img {
     width: 1.1em;
 }
 
-#experience .experience-container .tab-content .tab-pane .featuredLink a::after {
-    display: block;
-    width: auto;
-    height: auto;
-    bottom: 0em;
-    background-color: transparent;
-    transition: none;
-    opacity: 1;
-}
-
-#experience .experience-container .tab-content .tab-pane .featuredLink a.btn {
-    border: 1px solid var(--primary-color);
-    border-radius: .75rem;
-    transition: none;
-}
-
-#experience .experience-container .tab-content .tab-pane .featuredLink a.btn:focus {
-    box-shadow: none;
-}
-
-#experience .experience-container .tab-content .tab-pane .featuredLink a.btn:hover {
-    color: var(--text-color) !important;
-    opacity: 0.7;
+@media all and (max-width: 768px) {
+    #experience .card .card-body {
+        padding: 2rem 1rem;
+    }
 }
 
 /* Education */
@@ -469,46 +405,113 @@ header .navbar.animate {
     opacity: 0.8;
 }
 
-/* achievements */
+/* publications */
 
-#achievements a {
+#publications a {
     text-decoration: none;
 }
 
-#achievements h3 {
+#publications h3 {
     color: var(--text-secondary-color) !important;
 }
 
-#achievements .card {
+#publications .publication-card {
     background-color: var(--secondary-color) !important;
     border-radius: 1rem;
     box-shadow: 0 0 36px rgba(0,0,0,0.1);
-    /* transform: translate3d(0, 0, 0); */
     transition: box-shadow .2s linear,opacity .2s linear;
     border: 2px solid transparent;
 }
 
-#achievements .card h5 {
+#publications .publication-card h5 {
     color: var(--text-color) !important;
     opacity: 0.9;
 }
 
-#achievements .card:hover {
+#publications .publication-card:hover {
     border: 2px solid var(--text-color);
     transition: .3s;
 }
-#achievements .card:focus {
+#publications .publication-card:focus-visible {
     border: 2px solid var(--text-color);
     transition: .3s;
 }
 
-#achievements .card-text {
+#publications .card-text {
     background-color: var(--secondary-color) !important;
     color: var(--text-secondary-color) !important;
 }
 
-#achievements img {
-    border-radius: 0.7rem;
+#publications .journal-pill {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    margin-bottom: 0.8rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+#publications .journal-ppn {
+    background: #e6f2ff;
+    color: #104e7a;
+}
+
+#publications .journal-jhep {
+    background: #e8f3e8;
+    color: #285b30;
+}
+
+#publications .journal-jinst {
+    background: #fff1d9;
+    color: #704900;
+}
+
+#publications .journal-ppnp {
+    background: #fce9e5;
+    color: #873c2c;
+}
+
+#publications .journal-cpc {
+    background: #e7f2ef;
+    color: #165a4d;
+}
+
+#publications .journal-prl {
+    background: #eceafa;
+    color: #483c84;
+}
+
+.dark #publications .journal-ppn {
+    background: #18354f;
+    color: #bfddff;
+}
+
+.dark #publications .journal-jhep {
+    background: #233b2a;
+    color: #c5e8ca;
+}
+
+.dark #publications .journal-jinst {
+    background: #493817;
+    color: #ffe1a3;
+}
+
+.dark #publications .journal-ppnp {
+    background: #4a2c2a;
+    color: #ffc8bc;
+}
+
+.dark #publications .journal-cpc {
+    background: #183d37;
+    color: #b9e8dc;
+}
+
+.dark #publications .journal-prl {
+    background: #342d4c;
+    color: #d6ccff;
 }
 
 /* contact */

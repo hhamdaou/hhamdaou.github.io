@@ -1,20 +1,21 @@
 
-/* Default font for body */
+/* Body font */
 body {
-    font-family: "Lora", serif !important;
+    font-family: "DM Sans", sans-serif !important;
 }
 
-/* secondary font */
+/* Body font for secondary text */
 .secondary-font, #secondary-font {
-    font-family: "Lora", serif;
+    font-family: "DM Sans", sans-serif;
 }
 
-/* primary font */
+/* Display font for headings and primary interface text */
+h1, h2, h3, h4, h5, h6,
 .primary-font, #primary-font {
-    font-family: "Alata", sans-serif;
+    font-family: "Space Grotesk", sans-serif;
 }
 
-/* Default font */
+/* Utility font */
 .default-font, #default-font {
-    font-family: "Roboto", sans-serif;
+    font-family: "DM Sans", sans-serif;
 }

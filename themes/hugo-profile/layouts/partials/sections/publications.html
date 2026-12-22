@@ -1,0 +1,25 @@
+{{ if .Site.Params.publications.enable | default false }}
+{{- $publications := .Site.Language.Params.publications | default .Site.Params.publications -}}
+<section id="publications" class="py-5">
+    <div class="container">
+        <h3 class="text-center">{{ $publications.title | default .Site.Params.publications.title | default (i18n "publications") }}</h3>
+        <div class="px-0 px-md-5 px-lg-5">
+            <div class="row justify-content-center px-3 px-md-5 px-lg-5">
+                {{ range $publications.items | default .Site.Params.publications.items }}
+                <div class="col-lg-4 col-md-6 my-3">
+                    <a class="card publication-card my-3 h-100 p-3" href="{{ .url }}" title="{{ .title }}" target="_blank" rel="noopener noreferrer">
+                        <div class="card-body bg-transparent">
+                            <span class="journal-pill {{ .journalClass }}">{{ .journal }}</span>
+                            <h5 class="card-title bg-transparent">{{ .title }}</h5>
+                            <div class="card-text secondary-font">
+                                {{ .content }}
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+</section>
+{{ end }}
