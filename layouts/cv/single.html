@@ -1,0 +1,36 @@
+{{ define "head" }}
+<meta name="description" content="{{ .Params.description }}">
+<link rel="stylesheet" href="{{ (printf "%scss/cv.css?v=20261221-8" (.Site.Params.staticPath | default "")) | relURL }}">
+<script defer src="{{ (printf "%sfontawesome-6/all-6.4.2.js" (.Site.Params.staticPath | default "")) | relURL }}"></script>
+{{ end }}
+
+{{ define "title" }}
+{{ .Title }} | {{ .Site.Title }}
+{{ end }}
+
+{{ define "main" }}
+<main id="cv-page" class="cv-shell">
+  <aside class="cv-rail">
+    <nav class="cv-nav" aria-label="CV sections">
+      <a href="#basics">Basics</a>
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#research-teaching">Research and Teaching Activities</a>
+      <a href="#languages">Languages</a>
+      <a href="#interests">Interests</a>
+    </nav>
+  </aside>
+  <div class="cv-document">
+    <header class="cv-page-header">
+      <h1>CV</h1>
+      <a class="cv-pdf" href="{{ .Params.pdf | relURL }}" download aria-label="Download CV as PDF" title="Download PDF">
+        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+      </a>
+    </header>
+    <article class="cv-content">
+      {{ .Content }}
+    </article>
+  </div>
+</main>
+{{ end }}

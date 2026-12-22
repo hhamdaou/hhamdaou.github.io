@@ -1,0 +1,40 @@
+@media (max-width: 991.98px) {
+  #hero .row > .hero-image-column {
+    order: -1;
+  }
+
+  footer .container {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+
+  footer .text-center.pt-2 {
+    padding-top: 0 !important;
+  }
+
+  footer img[alt="Footer logo"] {
+    display: none;
+  }
+
+  footer .container .row {
+    margin: 0;
+  }
+
+  footer .container .col-md-4 {
+    font-size: 0.8rem;
+    line-height: 1.25;
+  }
+
+  footer .container .text-secondary {
+    font-size: 0.7rem;
+    line-height: 1.2;
+  }
+}
+
+#list-page .card img,
+#gallery .card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta http-equiv="Accept-CH" content="DPR, Viewport-Width, Width">
+<link rel="icon" href="/fav.png" type="image/gif">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload"
+      as="style"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+>
+<link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      media="print" onload="this.media='all'" />
+<noscript>
+  <link
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</noscript>
+
+
+<link rel="stylesheet" href="/css/font.css?v=20261207" media="all">
+
+
+
+<meta property="og:url" content="http://localhost:1313/cv/">
+	<meta property="og:site_name" content="Hassane Hamdaoui">
+	<meta property="og:title" content="Curriculum Vitae">
+	<meta property="og:description" content="Curriculum vitae of Hassane Hamdaoui, physicist and data scientist.">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="article">
+
+
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Curriculum Vitae">
+	<meta name="twitter:description" content="Curriculum vitae of Hassane Hamdaoui, physicist and data scientist.">
+
+
+
+
+  
+    <link rel="alternate" hreflang="en" href="http://localhost:1313/cv/" title="English">
+  
+  
+  <meta property="og:locale" content="en">
+  
+
+
+<link rel="stylesheet" href="/bootstrap-5/css/bootstrap.min.css" media="all"><link rel="stylesheet" href="/css/header.css?v=20261221-6" media="all">
+<link rel="stylesheet" href="/css/language-switcher.css" media="all">
+<link rel="stylesheet" href="/css/footer.css" media="all">
+
+
+<link rel="stylesheet" href="/css/theme.css" media="all">
+
+<style>
+    :root {
+        --text-color: #343a40;
+        --text-secondary-color: #6c757d;
+        --text-link-color: #007bff;
+        --background-color: #eaedf0;
+        --secondary-background-color: #64ffda1a;
+        --primary-color: #007bff;
+        --secondary-color: #f8f9fa;
+
+         
+        --text-color-dark: #e4e6eb;
+        --text-secondary-color-dark: #b0b3b8;
+        --text-link-color-dark: #ffffff;
+        --background-color-dark: #18191a;
+        --secondary-background-color-dark: #212529;
+        --primary-color-dark: #ffffff;
+        --secondary-color-dark: #212529;
+    }
+    body {
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    html {
+        background-color: var(--background-color) !important;
+    }
+
+    body::-webkit-scrollbar {
+        height: 0px;
+        width: 8px;
+        background-color: var(--background-color);
+    }
+
+    ::-webkit-scrollbar-track {
+        border-radius: 1rem;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        border-radius: 1rem;
+        background: #b0b0b0;
+        outline: 1px solid var(--background-color);
+    }
+
+    #search-content::-webkit-scrollbar {
+        width: .5em;
+        height: .1em;
+        background-color: var(--background-color);
+    }
+</style>
+
+
+
+<meta name="description" content="Curriculum vitae of Hassane Hamdaoui, physicist and data scientist.">
+<link rel="stylesheet" href="/css/cv.css?v=20261221-8">
+<script defer src="/fontawesome-6/all-6.4.2.js"></script>
+
+
+  
+  
+    <link rel="stylesheet" href="/style.css">
+  
+
+  <title>
+Curriculum Vitae | Hassane Hamdaoui
+
+  </title>
+</head>
+
+<body class="light">
+  
+  
+<script>
+    let localStorageValue = localStorage.getItem("pref-theme");
+    let mediaQuery = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+    switch (localStorageValue) {
+        case "dark":
+            document.documentElement.classList.add('dark');
+            document.body.classList.add('dark');
+            break;
+        case "light":
+            document.body.classList.remove('dark');
+            document.documentElement.classList.remove('dark');
+            break;
+        default:
+            if (mediaQuery) {
+                document.documentElement.classList.add('dark');
+                document.body.classList.add('dark');
+            }
+            break;
+    }
+</script>
+
+
+
+
+<script>
+    var prevScrollPos = window.pageYOffset;
+    window.addEventListener("scroll", function showHeaderOnScroll() {
+        let profileHeaderElem = document.getElementById("profileHeader");
+        let currentScrollPos = window.pageYOffset;
+        let resetHeaderStyle = false;
+        let showNavBarOnScrollUp =  true ;
+        let showNavBar = showNavBarOnScrollUp ? prevScrollPos > currentScrollPos : currentScrollPos > 0;
+        if (showNavBar) {
+            profileHeaderElem.classList.add("showHeaderOnTop");
+        } else {
+            resetHeaderStyle = true;
+        }
+        if(currentScrollPos === 0) {
+            resetHeaderStyle = true;
+        }
+        if(resetHeaderStyle) {
+            profileHeaderElem.classList.remove("showHeaderOnTop");
+        }
+        prevScrollPos = currentScrollPos;
+    });
+</script>
+
+
+
+<header id="profileHeader">
+    <nav class="pt-3 navbar navbar-expand-lg animate">
+        <div class="container-fluid mx-xs-2 mx-sm-5 mx-md-5 mx-lg-5">
+            
+            <a class="navbar-brand primary-font text-wrap" href="/">
+                
+                <img src="/fav.png" width="30" height="30"
+                    class="d-inline-block align-top">
+                Hassane Hamdaoui
+                
+            </a>
+
+            
+                <div>
+                    <input id="search" autocomplete="off" class="form-control mr-sm-2 d-none d-md-block" placeholder='Search...'
+                        aria-label="Search" oninput="searchOnChange(event)">
+                </div>
+            
+
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <svg aria-hidden="true" height="24" viewBox="0 0 16 16" version="1.1" width="24" data-view-component="true">
+                    <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>
+                </svg>
+            </button>
+
+            
+            <div class="collapse navbar-collapse text-wrap primary-font" id="navbarContent">
+                <ul class="navbar-nav ms-auto text-center">
+                    
+                        <li class="nav-item navbar-text d-block d-md-none">
+                            <div class="nav-link">
+                                <input id="search" autocomplete="off" class="form-control mr-sm-2" placeholder='Search...' aria-label="Search" oninput="searchOnChange(event)">
+                            </div>
+                        </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#about" aria-label="about">
+                            About Me
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#experience"
+                            aria-label="experience">
+                            Experience
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#education"
+                            aria-label="education">
+                            Education
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#projects"
+                            aria-label="projects">
+                            Projects
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#publications"
+                            aria-label="publications">
+                            Publications
+                        </a>
+                    </li>
+                    
+
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#contact"
+                            aria-label="contact">
+                            Contact
+                        </a>
+                    </li>
+                    
+
+                    
+
+                    
+                    
+                    
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link profile-tab-active" href="/cv/" title="Curriculum Vitae" aria-current="page">
+                            
+                            CV
+                        </a>
+                    </li>
+                    
+                    
+                    
+                    
+                    <li class="nav-item navbar-text">
+                        <a class="nav-link" href="/#gallery" title="Image gallery" >
+                            
+                            Gallery
+                        </a>
+                    </li>
+                    
+                    
+<li class="nav-item navbar-text dropdown">
+    <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button"
+        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        
+            🌐
+            <span class="d-none d-md-inline">English</span>
+        
+    </a>
+    <div class="dropdown-menu shadow-lg rounded" aria-labelledby="languageDropdown"><a class="dropdown-item text-center nav-link active" 
+               href="/" 
+               title="English">
+                English
+            </a><a class="dropdown-item text-center nav-link" 
+               href="/es/" 
+               title="Español">
+                Español
+            </a><a class="dropdown-item text-center nav-link" 
+               href="/fr/" 
+               title="Français">
+                Français
+            </a></div>
+</li>
+
+
+                    <li class="nav-item navbar-text">
+                        
+                        <div class="text-center">
+                            <button id="theme-toggle" type="button" aria-label="Toggle dark mode">
+                                <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                                </svg>
+                                <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="5"></circle>
+                                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                            </button>
+                        </div>
+                    </li>
+                    
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+</header>
+<div id="content">
+<main id="cv-page" class="cv-shell">
+  <aside class="cv-rail">
+    <nav class="cv-nav" aria-label="CV sections">
+      <a href="#basics">Basics</a>
+      <a href="#work">Work</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#research-teaching">Research and Teaching Activities</a>
+      <a href="#languages">Languages</a>
+      <a href="#interests">Interests</a>
+    </nav>
+  </aside>
+  <div class="cv-document">
+    <header class="cv-page-header">
+      <h1>CV</h1>
+      <a class="cv-pdf" href="/Resume_Hamdaoui.pdf" download aria-label="Download CV as PDF" title="Download PDF">
+        <i class="fas fa-file-pdf" aria-hidden="true"></i>
+      </a>
+    </header>
+    <article class="cv-content">
+      <section class="cv-card" id="basics">
+<h2>Basics</h2>
+<dl class="cv-basics">
+<dt><i class="fas fa-user" aria-hidden="true"></i>Name</dt><dd>Hassane Hamdaoui</dd>
+<dt><i class="fas fa-briefcase" aria-hidden="true"></i>Label</dt><dd>Physicist, Data Scientist</dd>
+<dt><i class="fas fa-envelope" aria-hidden="true"></i>Email</dt><dd><a href="mailto:hamdaouihassane@gmail.com">hamdaouihassane@gmail.com</a></dd>
+<dt><i class="fas fa-phone" aria-hidden="true"></i>Phone</dt><dd><a href="tel:+46734796613">(+46) 734796613</a></dd>
+<dt><i class="fas fa-globe" aria-hidden="true"></i>Website</dt><dd><a href="https://hhamdaou.github.io">https://hhamdaou.github.io</a></dd>
+<dt><i class="fas fa-file-lines" aria-hidden="true"></i>Summary</dt><dd>PhD in Physics with expertise in advanced data analysis, statistical modeling, and machine learning. Experienced in handling large datasets and optimizing web applications.</dd>
+<dt><i class="fas fa-location-dot" aria-hidden="true"></i>Location</dt><dd>Uppsala, Sweden</dd>
+</dl>
+</section>
+<section class="cv-card" id="work">
+<h2>Work</h2>
+<div class="cv-entry">
+<div class="cv-entry-meta"><span class="cv-date">2024.02 - Present</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Uppsala, Sweden</span></div>
+<div class="cv-entry-detail"><h3>Researcher</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Uppsala University</p><p class="cv-summary">Leading data analysis and software development for research projects.</p><ul><li>Analyze LHC data collected by ATLAS in searches for exotic particles using data-driven background estimation.</li><li>Develop and optimize a web application to query run data from multiple databases, process relevant information, and store it in PostgreSQL, with ReactJS powering the front end.</li><li>Collaborate across data-driven analysis, physics, and software teams; contribute to ATLAS detector operations.</li></ul></div>
+</div>
+<div class="cv-entry">
+<div class="cv-entry-meta"><span class="cv-date">2021.11 - 2023.11</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Stony Brook, NY, US</span></div>
+<div class="cv-entry-detail"><h3>Postdoctoral Associate</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Stony Brook University</p><p class="cv-summary">Conducted data analysis using IceCube Neutrino Observatory data.</p><ul><li>Measured the neutrino-nucleon cross section with IceCube cascade data.</li><li>Searched for nuclearites.</li></ul></div>
+</div>
+<div class="cv-entry">
+<div class="cv-entry-meta"><span class="cv-date">2016.11 - 2021.06</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div>
+<div class="cv-entry-detail"><h3>Doctorate in High Energy Physics</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Mohammed V University</p><p class="cv-summary">Observation of light-by-light scattering in heavy-ion collisions with the ATLAS detector at the LHC.</p><ul><li>Measured light-by-light scattering and studied argon emulation and particle identification in the ATLAS Transition Radiation Tracker.</li><li>Contributed to digital optical module integration for KM3NeT.</li></ul></div>
+</div>
+</section>
+<section class="cv-card" id="education">
+<h2>Education</h2>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2016.11 - 2021.06</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>PhD in High Energy Physics</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Mohammed V University</p><p>Thesis: Observation of light-by-light scattering in heavy-ion collisions with the ATLAS detector at the LHC.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2014.11 - 2016.06</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Oujda, Morocco</span></div><div class="cv-entry-detail"><h3>Master of Science in Physics of Matter and Radiation</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Mohammed I University</p><p>Coursework included Python programming and data analysis.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2011.11 - 2014.06</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Oujda, Morocco</span></div><div class="cv-entry-detail"><h3>Bachelor of Science in Physics</h3><p class="cv-org"><i class="fas fa-building-columns" aria-hidden="true"></i>Mohammed I University</p></div></div>
+</section>
+<section class="cv-card" id="skills">
+<h2>Skills</h2>
+<dl class="cv-basics"><dt>Programming</dt><dd>Python, C/C++, SQL, JavaScript, MATLAB, shell scripting</dd><dt>Tools</dt><dd>Git, Docker, ReactJS, Flask, pandas, scikit-learn, Django</dd><dt>Methods</dt><dd>Machine learning, statistical modeling, data analysis, high-performance computing</dd></dl>
+</section>
+<section class="cv-card" id="research-teaching">
+<h2>Research and Teaching Activities</h2>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2026.05</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Blois, France</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p><a href="https://blois.in2p3.fr/2026/">Blois 2026 - 37th Rencontres de Blois</a>: Searches for vector-like fermions and leptoquarks with ATLAS.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2025.06</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Sussex, UK</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p><a href="https://iop.eventsair.com/win-2025/">WIN 2025 - Weak Interactions and Neutrinos</a>: Dark matter searches with ATLAS and CMS at the LHC.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2022.09</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Online</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://indico.cern.ch/event/1150631/">PyHEP 2022 workshop</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2021.10</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Princeton, NJ, US</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="http://codas-hep.org/">School on Computational and Data Science for High Energy Physics</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2021.10</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Lisbon, Portugal</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p><a href="https://indico.lip.pt/event/688/contributions/3777/">12th International Workshop on Multiple Partonic Interactions at the LHC</a>: Jets and ultra-peripheral physics.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2021.09</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Online / St. Petersburg</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p><a href="https://indico.cern.ch/event/1012633/">LXXI International Conference on Nuclear Physics and Elementary Particle Physics</a>: Ultra-peripheral physics with ATLAS.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2021.07</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Online</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://indico.cern.ch/event/1019958/">PyHEP 2021 workshop</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019-2020</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>Teaching</h3><p>Monte Carlo simulation with GEANT4 for master's students, Faculty of Sciences, November 2019 - March 2020.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019-2020</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>Teaching</h3><p>Nuclear Physics practical work for bachelor's students, Faculty of Sciences, September 2019 - January 2020.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019.08</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Geneva, Switzerland</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://indico.cern.ch/event/795313/">CERN-Fermilab Hadron Collider Physics Summer School</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019.05</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Trieste, Italy</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="http://indico.ictp.it/event/8679/overview">Workshop on interpreting LHC Run 2 data and beyond</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019.05-07</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>Training</h3><p>University pedagogy, Faculty of Sciences.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019.03</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>La Thuile, Italy</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://agenda.infn.it/event/17057/">La Thuile - Rencontres de Physique de la Vallée d'Aoste</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2019.02-03</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>Training</h3><p>Scientific publishing, Faculty of Sciences.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.12</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Casablanca, Morocco</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p>National Meeting for Youth Researchers in Physics, Faculty of Sciences Ben M'Sik.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.09</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Geneva, Switzerland</span></div><div class="cv-entry-detail"><h3>Qualification</h3><p>ATLAS Qualification Task, CERN.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.10</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Rabat, Morocco</span></div><div class="cv-entry-detail"><h3>Participant and Organizer</h3><p><a href="http://fsr.um5.ac.ma/EFMMIN5/">Franco-Moroccan School of Nuclear Measurement and Instrumentation</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.08</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Islamabad, Pakistan</span></div><div class="cv-entry-detail"><h3>First Prize, Presentation Competition</h3><p>National Center for Physics.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.08</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Islamabad, Pakistan</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="http://indico.ncp.edu.pk/indico/conferenceDisplay.py?confId=127">7th School on LHC Physics</a>, National Center for Physics.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.07</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Windhoek, Namibia</span></div><div class="cv-entry-detail"><h3>Presenter</h3><p><a href="https://indico.cern.ch/event/667667/contributions/2951740/">First Biennial African Conference on Fundamental Physics and Applications</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.06-07</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Windhoek, Namibia</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://indico.cern.ch/event/656460/">Fifth African School of Fundamental Physics and its Applications</a>.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.04</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Maratea, Italy</span></div><div class="cv-entry-detail"><h3>Participant</h3><p><a href="https://indico.cern.ch/event/673580/">Spring School for Electroweak Symmetry Breaking</a>, VBSCan COST Network.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.04-05</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Geneva, Switzerland</span></div><div class="cv-entry-detail"><h3>Traineeship</h3><p>ATLAS Transition Radiation Tracker group, CERN.</p></div></div>
+<div class="cv-entry"><div class="cv-entry-meta"><span class="cv-date">2018.02</span><span class="cv-location"><i class="fas fa-location-dot" aria-hidden="true"></i>Marrakesh, Morocco</span></div><div class="cv-entry-detail"><h3>Organizer</h3><p><a href="https://physicsmasterclasses.org/index.php?cat=archive&page=schedule_2018">ATLAS Master Classes</a>, Victor Hugo High School.</p></div></div>
+</section>
+<section class="cv-card" id="languages">
+<h2>Languages</h2>
+<dl class="cv-basics"><dt>Arabic</dt><dd>Native speaker</dd><dt>English</dt><dd>Fluent</dd><dt>French</dt><dd>Fluent</dd></dl>
+</section>
+<section class="cv-card" id="interests">
+<h2>Interests</h2>
+<ul class="cv-interest-list"><li>Football</li><li>Hiking</li><li>Camping</li><li>Skiing</li><li>Photography</li><li>Cinema</li><li>Travel</li><li>Reading</li></ul>
+</section>
+    </article>
+  </div>
+</main>
+
+  </div><footer>
+    <div class="text-center pt-2">
+    
+
+    
+
+    
+
+    
+
+    
+</div><div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-4 text-center">
+            
+                <div class="pb-2">
+                    <a href="http://localhost:1313/" title="Hassane Hamdaoui">
+                        <img alt="Footer logo" src="/fav.png"
+                            height="40px" width="40px">
+                    </a>
+                </div>
+            
+            &copy; 2026  All rights reserved
+            <div class="text-secondary">
+                Made with
+                <span class="text-danger">
+                    &#10084;
+                </span>
+                and
+                <a href="https://github.com/gurusabarish/hugo-profile" target="_blank"
+                    title="Designed and developed by gurusabarish">
+                    Hugo Profile
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+</footer><script src="/bootstrap-5/js/bootstrap.bundle.min.js"></script>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.documentElement.classList.add('dark');
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+        document.documentElement.classList.remove('dark');
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.documentElement.classList.add('dark');
+        document.body.classList.add('dark');
+    }
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            document.documentElement.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            document.documentElement.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+
+</script>
+
+
+    <script>
+      
+      window.searchIndexURL = "/index.json";
+    </script>
+    <script src="/js/search.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+  <section id="search-content" class="py-2">
+    <div class="container" id="search-results"></div>
+  </section>
+</body>
+
+</html>

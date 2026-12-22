@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hassane Hamdaoui</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content on Hassane Hamdaoui</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 25 Jun 2022 18:35:46 +0530</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Galería de Imágenes</title>
+				<link>http://localhost:1313/es/gallery/</link>
+				<pubDate>Sat, 25 Jun 2022 18:35:46 +0530</pubDate>
+				<guid>http://localhost:1313/es/gallery/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Galerie d&#39;Images</title>
+				<link>http://localhost:1313/fr/gallery/</link>
+				<pubDate>Sat, 25 Jun 2022 18:35:46 +0530</pubDate>
+				<guid>http://localhost:1313/fr/gallery/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Image Gallery</title>
+				<link>http://localhost:1313/gallery/</link>
+				<pubDate>Sat, 25 Jun 2022 18:35:46 +0530</pubDate>
+				<guid>http://localhost:1313/gallery/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Curriculum Vitae</title>
+				<link>http://localhost:1313/cv/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/cv/</guid>
+				<description>&lt;section class=&#34;cv-card&#34; id=&#34;basics&#34;&gt;&#xA;&lt;h2&gt;Basics&lt;/h2&gt;&#xA;&lt;dl class=&#34;cv-basics&#34;&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-user&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Name&lt;/dt&gt;&lt;dd&gt;Hassane Hamdaoui&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-briefcase&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Label&lt;/dt&gt;&lt;dd&gt;Physicist, Data Scientist&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-envelope&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Email&lt;/dt&gt;&lt;dd&gt;&lt;a href=&#34;mailto:hamdaouihassane@gmail.com&#34;&gt;hamdaouihassane@gmail.com&lt;/a&gt;&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-phone&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Phone&lt;/dt&gt;&lt;dd&gt;&lt;a href=&#34;tel:+46734796613&#34;&gt;(+46) 734796613&lt;/a&gt;&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-globe&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Website&lt;/dt&gt;&lt;dd&gt;&lt;a href=&#34;https://hhamdaou.github.io&#34;&gt;https://hhamdaou.github.io&lt;/a&gt;&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-file-lines&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Summary&lt;/dt&gt;&lt;dd&gt;PhD in Physics with expertise in advanced data analysis, statistical modeling, and machine learning. Experienced in handling large datasets and optimizing web applications.&lt;/dd&gt;&#xA;&lt;dt&gt;&lt;i class=&#34;fas fa-location-dot&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Location&lt;/dt&gt;&lt;dd&gt;Uppsala, Sweden&lt;/dd&gt;&#xA;&lt;/dl&gt;&#xA;&lt;/section&gt;&#xA;&lt;section class=&#34;cv-card&#34; id=&#34;work&#34;&gt;&#xA;&lt;h2&gt;Work&lt;/h2&gt;&#xA;&lt;div class=&#34;cv-entry&#34;&gt;&#xA;&lt;div class=&#34;cv-entry-meta&#34;&gt;&lt;span class=&#34;cv-date&#34;&gt;2024.02 - Present&lt;/span&gt;&lt;span class=&#34;cv-location&#34;&gt;&lt;i class=&#34;fas fa-location-dot&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Uppsala, Sweden&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div class=&#34;cv-entry-detail&#34;&gt;&lt;h3&gt;Researcher&lt;/h3&gt;&lt;p class=&#34;cv-org&#34;&gt;&lt;i class=&#34;fas fa-building-columns&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Uppsala University&lt;/p&gt;&lt;p class=&#34;cv-summary&#34;&gt;Leading data analysis and software development for research projects.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Analyze LHC data collected by ATLAS in searches for exotic particles using data-driven background estimation.&lt;/li&gt;&lt;li&gt;Develop and optimize a web application to query run data from multiple databases, process relevant information, and store it in PostgreSQL, with ReactJS powering the front end.&lt;/li&gt;&lt;li&gt;Collaborate across data-driven analysis, physics, and software teams; contribute to ATLAS detector operations.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;cv-entry&#34;&gt;&#xA;&lt;div class=&#34;cv-entry-meta&#34;&gt;&lt;span class=&#34;cv-date&#34;&gt;2021.11 - 2023.11&lt;/span&gt;&lt;span class=&#34;cv-location&#34;&gt;&lt;i class=&#34;fas fa-location-dot&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Stony Brook, NY, US&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div class=&#34;cv-entry-detail&#34;&gt;&lt;h3&gt;Postdoctoral Associate&lt;/h3&gt;&lt;p class=&#34;cv-org&#34;&gt;&lt;i class=&#34;fas fa-building-columns&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Stony Brook University&lt;/p&gt;&lt;p class=&#34;cv-summary&#34;&gt;Conducted data analysis using IceCube Neutrino Observatory data.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Measured the neutrino-nucleon cross section with IceCube cascade data.&lt;/li&gt;&lt;li&gt;Searched for nuclearites.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;div class=&#34;cv-entry&#34;&gt;&#xA;&lt;div class=&#34;cv-entry-meta&#34;&gt;&lt;span class=&#34;cv-date&#34;&gt;2016.11 - 2021.06&lt;/span&gt;&lt;span class=&#34;cv-location&#34;&gt;&lt;i class=&#34;fas fa-location-dot&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Rabat, Morocco&lt;/span&gt;&lt;/div&gt;&#xA;&lt;div class=&#34;cv-entry-detail&#34;&gt;&lt;h3&gt;Doctorate in High Energy Physics&lt;/h3&gt;&lt;p class=&#34;cv-org&#34;&gt;&lt;i class=&#34;fas fa-building-columns&#34; aria-hidden=&#34;true&#34;&gt;&lt;/i&gt;Mohammed V University&lt;/p&gt;&lt;p class=&#34;cv-summary&#34;&gt;Observation of light-by-light scattering in heavy-ion collisions with the ATLAS detector at the LHC.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Measured light-by-light scattering and studied argon emulation and particle identification in the ATLAS Transition Radiation Tracker.&lt;/li&gt;&lt;li&gt;Contributed to digital optical module integration for KM3NeT.&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&#xA;&lt;/div&gt;&#xA;&lt;/section&gt;</description>
+			</item>
+	</channel>
+</rss>
