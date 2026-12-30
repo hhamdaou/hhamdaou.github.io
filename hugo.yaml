@@ -719,12 +719,12 @@ params:
       - title: "Search for pair-production of vector-like T quarks decaying into a top quark and a spin-0 particle in the diphoton final state in proton-proton collisions at sqrt(s) = 13 TeV with the ATLAS detector"
         journal: "Journal of High Energy Physics"
         journalClass: "journal-jhep"
-        content: "ATLAS Collaboration. JHEP 12 (2026) 144."
+        content: "2026."
         url: "https://link.springer.com/article/10.1007/JHEP12%282026%29144"
       - title: "Ultra-Peripheral Physics with ATLAS"
         journal: "Physics of Particles and Nuclei"
         journalClass: "journal-ppn"
-        content: "54(4), 729-733 (2023)."
+        content: "2023."
         url: "https://doi.org/10.1134/S1063779623040160"
       - title: "Search for invisible Higgs-boson decays in vector-boson fusion events"
         journal: "Journal of High Energy Physics"
@@ -754,7 +754,7 @@ params:
       - title: "Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions"
         journal: "Physical Review Letters"
         journalClass: "journal-prl"
-        content: "123, 052001 (2019)."
+        content: "2019."
         url: "https://link.aps.org/doi/10.1103/PhysRevLett.123.052001"
 
   # projects
