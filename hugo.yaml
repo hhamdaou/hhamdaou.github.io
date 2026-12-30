@@ -714,10 +714,10 @@ params:
     title: "Publications"
     items:
       - title: "Search for pair-production of vector-like T quarks decaying into a top quark and a spin-0 particle in the diphoton final state in proton-proton collisions at sqrt(s) = 13 TeV with the ATLAS detector"
-        journal: "Submitted to JHEP"
+        journal: "Journal of High Energy Physics"
         journalClass: "journal-jhep"
-        content: "ATLAS Collaboration. arXiv:2607.28381 [hep-ex] (2026)."
-        url: "https://arxiv.org/abs/2607.28381"
+        content: "ATLAS Collaboration. JHEP 12 (2026) 144."
+        url: "https://link.springer.com/article/10.1007/JHEP12%282026%29144"
       - title: "Ultra-Peripheral Physics with ATLAS"
         journal: "Physics of Particles and Nuclei"
         journalClass: "journal-ppn"
