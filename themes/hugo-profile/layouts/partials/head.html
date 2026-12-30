@@ -31,7 +31,7 @@
 <!-- Multilingual SEO -->
 {{ if hugo.IsMultilingual }}
   {{ range .AllTranslations }}
-    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" title="{{ .Language.Label }}">
+    <link rel="alternate" hreflang="{{ .Language.Name }}" href="{{ .Permalink }}" title="{{ .Language.Label | default .Language.Params.label | default .Language.Name }}">
   {{ end }}
   <!-- OpenGraph locale -->
   <meta property="og:locale" content="{{ .Language.Lang }}">

@@ -13,6 +13,7 @@ defaultContentLanguageInSubdir: false
 
 languages:
   en:
+    label: "English"
     weight: 1
     contentDir: "content"
     params:
@@ -30,6 +31,7 @@ languages:
           url: /gallery
           weight: 2
   es:
+    label: "Español"
     weight: 2
     contentDir: "content/es"
     menu:
@@ -256,6 +258,7 @@ languages:
         enable: true
         title: "Publicaciones"
   fr:
+    label: "Français"
     contentDir: "content/fr"
     weight: 3
     menu:
